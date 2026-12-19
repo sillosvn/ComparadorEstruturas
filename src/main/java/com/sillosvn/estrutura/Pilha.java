@@ -57,7 +57,7 @@ public class Pilha<E> {
         long start = System.nanoTime();
         int steps = 0;
         boolean found = false;
-        Pilha<E> auxPilha = new Pilha<>();//Usar como auxiliar para receber o pilha.pop da pilha principal, quando o remove não for o top.
+        Pilha<E> auxPilha = new Pilha<>();//Usar como auxiliar para receber o pilha.pop da pilha principal, quando o removido não for o top.
 
         while(top!=null){
             if(top.value.equals(value)){

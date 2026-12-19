@@ -14,3 +14,7 @@ Registro do projeto e dos aprendizados em Java, Quarkus e Estruturas de Dados.
 - Validação da `Pilha<E>` via `TestJava`, confirmando contagem de passos, da ordem após remoção e tempo.
 - Criação das classes base de `Fila`, `ListaEncadeada` e `ListaDuplamenteEncadeada` para as próximas etapas.
 
+## 19/12/2026
+- Implementação completa da `Fila<E>` (FIFO) encadeada do zero (`enqueue`, `dequeue`, `getSize`, `search` e `remove`).
+- Validação da `Fila<E>` via `TestJava`, confirmando contagem de passos, preservação da ordem e atualização do tamanho após remoção.
+

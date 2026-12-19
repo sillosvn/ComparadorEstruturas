@@ -5,10 +5,9 @@ Testes em Java 21 + Quarkus comparando estruturas de dados feitas do zero (conta
 ## Lista
 - [x] Result
 - [x] Pilha
-- [ ] Fila
+- [x] Fila
 - [ ] Lista encadeada
 - [ ] Lista duplamente encadeada
 - [ ] Vetor
 - [ ] Arvores
 - [ ] Rotas Quarkus + tela web
-
