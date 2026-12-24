@@ -18,3 +18,8 @@ Registro do projeto e dos aprendizados em Java, Quarkus e Estruturas de Dados.
 - Implementação completa da `Fila<E>` (FIFO) encadeada do zero (`enqueue`, `dequeue`, `getSize`, `search` e `remove`).
 - Validação da `Fila<E>` via `TestJava`, confirmando contagem de passos, preservação da ordem e atualização do tamanho após remoção.
 
+## 23/12/2026
+- Implementação completa da `ListaEncadeada<E>`
+(`insert`, `add`, `getSize`, `search` e `remove` manipulando ponteiros diretamente).
+- Validação da `ListaEncadeada<E>` via `TestJava`, já comparando passos e tempo de remoção contra a `Fila<E>`.
+

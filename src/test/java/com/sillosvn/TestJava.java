@@ -1,6 +1,7 @@
 package com.sillosvn;
 import com.sillosvn.estrutura.Pilha;
 import com.sillosvn.estrutura.Fila;
+import com.sillosvn.estrutura.ListaEncadeada;
 
 public class TestJava {
     public static void main(String[] args) {
@@ -22,5 +23,19 @@ public class TestJava {
         System.out.println(fila.remove(32));
         System.out.println(fila.getSize());
         System.out.println(fila.search(7));
+        ListaEncadeada<Integer> lista = new ListaEncadeada<>();
+        lista.add(6);
+        lista.add(4);
+        lista.insert(8);
+        lista.add(32);
+        lista.add(7);
+        System.out.println(lista.search(6));
+        System.out.println(lista.remove(32));
+        System.out.println(lista.getSize());
+        System.out.println(lista.search(7));
+        System.out.println(lista.remove(7));
+        lista.add(50);
+        System.out.println(lista.search(50));
+        System.out.println(lista.remove(999));
     }
 }
